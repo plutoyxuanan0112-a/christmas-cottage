@@ -4,6 +4,8 @@
 
 使用 Three.js 渲染，Vite 构建。
 
+[在线体验](https://christmas-cottage.pages.dev/)
+
 ## Development
 
 ```bash
