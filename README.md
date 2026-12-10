@@ -19,6 +19,14 @@ npm run build
 
 构建输出为 `dist/index.html`。成品为 `christmas-cottage.html`。
 
+## Cloudflare Pages
+
+```bash
+npm run build:pages
+```
+
+构建目录为 `dist`。
+
 ## License
 
 项目许可见 [LICENSE](LICENSE)，第三方许可见 [notices](notices/)。

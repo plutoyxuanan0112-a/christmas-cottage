@@ -3,7 +3,7 @@ import {mergeStatic} from './decorations';
 import {timber,upholstery} from './furniture-materials';
 import {curtainStyles} from './room-finishes';
 import {addTVTrim,stringLights} from './christmas-trim';
-import TV_VIDEO_URL from './assets/cottage-tv.mp4?inline';
+import TV_VIDEO_URL from './assets/cottage-tv.mp4?url';
 
 export const windowSpec={center:4.52,width:3.54,bottom:.055,top:3.76,wall:4.5};
 const basic=(color)=>new THREE.MeshBasicMaterial({color,fog:false,toneMapped:false});
